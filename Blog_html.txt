@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enactus Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="logo-enactus.png" alt="Enactus Sustentável">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">INÍCIO</a></li>
+                <li><a href="#">SOBRE</a></li>
+                <li><a href="#">EQUIPE</a></li>
+                <li><a href="#">DICAS</a></li>
+                <li><a href="#">TUTORIAIS</a></li>
+                <li><a href="#">NOTÍCIAS</a></li>
+                <li><a href="#">IMPACTO</a></li>
+                <li><a href="#">CONTATO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Transformamos ideias em <span>impacto positivo.</span></h1>
+            <p>Somos um time de jovens protagonistas que acreditam no poder da ação para criar um mundo mais justo, consciente e sustentável.</p>
+            <a href="#" class="btn-primary">CONHEÇA NOSSO PROJETO</a>
+        </div>
+        <div class="hero-image">
+            <img src="hands-plant.jpg" alt="Mãos segurando terra com uma planta">
+        </div>
+    </section>
+
+    <section class="container blog-section">
+        <div class="section-header">
+            <h2>Últimas do Blog</h2>
+            <a href="#">VER TODOS →</a>
+        </div>
+        <div class="grid-cards">
+            <article class="card">
+                <img src="dicas.jpg" alt="Dicas">
+                <div class="card-body">
+                    <span class="tag">DICAS SUSTENTÁVEIS</span>
+                    <h3>7 dicas simples para reduzir o lixo no dia a dia</h3>
+                    <p>Pequenas mudanças que fazem uma grande diferença!</p>
+                    <small>12 de maio de 2024</small>
+                </div>
+            </article>
+            </div>
+    </section>
+
+    <section class="container team-section">
+        <div class="section-header">
+            <h2>Nossa Equipe</h2>
+            <a href="#">CONHEÇA TODOS →</a>
+        </div>
+        <div class="team-grid">
+            <div class="member-card">
+                <img src="ana.jpg" alt="Ana Clara">
+                <h4>Ana Clara</h4>
+                <p>Líder de Projeto</p>
+                <div class="social-icons">...</div>
+            </div>
+            </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <p>Quer receber mais dicas e novidades do nosso projeto?</p>
+            <form>
+                <input type="email" placeholder="Seu melhor e-mail">
+                <button type="submit">CADASTRAR</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <img src="logo-white.png" alt="Enactus White">
+                <p>Acreditamos que juntos podemos criar um futuro melhor para todos.</p>
+            </div>
+            <div class="footer-links">
+                <h4>NAVEGAÇÃO</h4>
+                <ul>
+                    <li>Início</li>
+                    <li>Sobre</li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>CONTATO</h4>
+                <p>contato@enactussustentavel.com</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
