@@ -1,0 +1,250 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #f9f9f7;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px;
+    background: #ffffff;
+}
+
+.logo {
+    font-weight: bold;
+    color: #2d5a27;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+    background-color: #fff;
+}
+
+.hero-content {
+    max-width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #1a1a1a;
+}
+
+.hero-content h1 span {
+    color: #4a7c44;
+}
+
+.btn-primary {
+    background-color: #3e5c33;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* Cards Section */
+.blog-section {
+    padding: 50px 10%;
+}
+
+.container-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.tag {
+    background: #eef5ed;
+    color: #4a7c44;
+    font-size: 10px;
+    padding: 5px;
+    font-weight: bold;
+}
+
+/* Newsletter */
+.newsletter {
+    background-color: #3e5c33;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.newsletter input {
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border: none;
+}
+
+.newsletter button {
+    padding: 10px 20px;
+    background-color: #8db53f;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 10%;
+    background-color: #f4f6f3; 
+    text-align: center;
+}
+
+.feature-item {
+    max-width: 250px;
+}
+
+.icon-circle {
+    width: 80px;
+    height: 80px;
+    background-color: #3e5c33; 
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 30px;
+}
+
+.feature-item h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+.feature-item p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.feature-item a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #3e5c33;
+    font-size: 12px;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 10%;
+    background-color: #f4f6f3; 
+    text-align: center;
+}
+
+.feature-item {
+    max-width: 250px;
+}
+
+.icon-circle {
+    width: 80px;
+    height: 80px;
+    background-color: #3e5c33;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 30px;
+}
+
+.feature-item h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+.feature-item p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.feature-item a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #3e5c33;
+    font-size: 12px;
+}
+
+/* carrossel */
+.team-carousel {
+    display: flex;           
+    flex-wrap: nowrap;       
+    overflow-x: auto;        
+    gap: 20px;               
+    padding: 70px;
+    scroll-snap-type: x mandatory; 
+    -webkit-overflow-scrolling: touch; 
+}
+
+
+.team-card {
+    flex: 0 0 250px;         
+    scroll-snap-align: center;
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.team-carousel::-webkit-scrollbar {
+    display: none;
+}
+.team-carousel {
+    -ms-overflow-style: none; 
+}
